@@ -21,17 +21,24 @@ The common solution found by the more enthusiastic people is to buy a good contr
 - More simple and reliable controller;
 - Very wide range of possibilites for user interface;
 - User configurable data to be shown/log easily;
-- Built-in motor parameter identification;
+- Built-in motor parameter identification.
+
 
 ## How Does LegStrong Accomplish Its Goals?
 
 - [TI InstaSPIN FOC](http://www.ti.com/ww/en/mcu/instaspin/instaspin-foc.shtml?DCMP=c2x-instaspin&HQS=instaspin-foc):
+
     Is an advanced motor control technique currently employed in high-end industrial AC machine drives. FOC has been applied to a custom brushless DC motor controller in an effort to prove its inherent superiority over control techniques currently employed in commercially available BLDC motor controllers. Of special concern is the controller’s ability to sensorlessly and stably control brushless DC motors at low speeds and the controller’s dynamic response. Results show that when applied to a small custom built brushless DC motor controller, field oriented control is far superior to commercial control techniques in regards to response times and low speed commutation capability.
 
-- [OBD-II PIDs](https://en.wikipedia.org/wiki/OBD-II_PIDs) via Bluetooh using an [ELM327 emulator](https://en.wikipedia.org/wiki/ELM327)
+- [OBD-II PIDs](https://en.wikipedia.org/wiki/OBD-II_PIDs) via Bluetooh using an [ELM327 emulator]
+ (https://en.wikipedia.org/wiki/ELM327): 
+
     OBD-II PIDs (On-board diagnostics Parameter IDs) are codes used to request data from a vehicle, used as a diagnostic tool. There are many applications available for smartphone/tablet devices in any platform (Android, iOS, Windows, Blackberry, Symbian and probably others) that can connect and receive data using this protocol. Those applications are made for combustion engine vehicles, but are being used with success in many electric vehicles. Torque for Android is a good example, with over 5 Million installs.
 
-- Use of Open-Source platforms in both hardware and software. 
+- Use of Open-Source platforms in both hardware and software:
+
+    CircuitMaker for PCB design, Code Composer Studio for code development and GitHub for online project hosting using Git.
+
 
 ## LegStrong Features:
 - Operating voltage range from 12V to 60V;
@@ -47,4 +54,4 @@ The common solution found by the more enthusiastic people is to buy a good contr
 - Battery State of Charge and Low cutoff (under software development);
 - Torque Sensor or Analog Throttle (under software development);
 - Field Weakening allows you to run motors faster than normal back-emf limit (under software development);
-- Thermal Rollback (under software development);
+- Thermal Rollback (under software development).
