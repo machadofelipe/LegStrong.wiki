@@ -54,3 +54,7 @@ The common solution found by the more enthusiastic people is to buy a good contr
 - Torque Sensor or Analog Throttle (under software development);
 - Field Weakening allows you to run motors faster than normal back-emf limit (under software development);
 - Thermal Rollback (under software development).
+
+## External Links
+https://circuitmaker.com/Projects/Details/machado-felipe/LegStrong
+
