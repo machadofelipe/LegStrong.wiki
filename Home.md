@@ -1,5 +1,3 @@
-# Home #
-
 ![](https://github.com/machadofelipe/LegStrong/blob/master/documentation/images/controller.jpg)
 
 ## What is LegStrong?
