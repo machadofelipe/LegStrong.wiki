@@ -57,4 +57,5 @@ The common solution found by the more enthusiastic people is to buy a good contr
 
 ## External Links
 https://circuitmaker.com/Projects/Details/machado-felipe/LegStrong
-
+https://endless-sphere.com/forums/viewtopic.php?f=2&t=88285
+https://www.youtube.com/watch?v=HpnT7h7fUU8
